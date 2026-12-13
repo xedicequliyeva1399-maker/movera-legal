@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movera: Fitnes və Sağlamlıq</title>
+<meta name="description" content="Məşq, su, yuxu, çəki və əlavələr izləyicisi. 7 gün pulsuz sına.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--primary:#C6FF3D;--bg:#0B0B0F;--card:#17171D;--card2:#1F1F27;--text:#fff;--muted:#A1A1AA;--border:#26262E;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--primary)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:10px;font:700 22px "Space Grotesk",Inter,sans-serif;color:var(--text);text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:10px;border:1px solid var(--border)}
+header nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(36px,6vw,60px)}
+h1 em{font-style:normal;color:var(--primary)}
+.lead{color:var(--muted);font-size:19px;max-width:520px}
+.soon{display:inline-block;margin-top:12px;padding:14px 28px;border-radius:999px;background:var(--primary);color:#0B0B0F;font-weight:700}
+.note{display:block;margin-top:12px;color:var(--muted);font-size:14px}
+.shot{width:100%;height:auto;border-radius:28px;border:1px solid var(--border);display:block}
+.hero .shot{max-width:300px;margin:0 auto}
+section{padding:40px 0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px}
+.card h3{font-size:20px;margin:8px 0 6px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{font-size:28px}
+.tag{font-size:12px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:.06em}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shots figure{margin:0}
+.shots figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
+.warn{background:var(--card2);border-radius:20px;padding:20px 22px;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--border);margin-top:40px;padding:28px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr;padding:24px 0 40px}
+  .grid{grid-template-columns:1fr}
+  .shots{grid-template-columns:repeat(2,1fr)}
+  header nav{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#"><img src="img/icon.svg" alt="">Movera</a>
+    <nav><a href="#imkanlar">İmkanlar</a><a href="#ekranlar">Ekranlar</a><a href="#elaqe">Əlaqə</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Hər gün bir az <em>hərəkət</em></h1>
+        <p class="lead">Movera gündəlik hərəkət vərdişi qurmağa kömək edən fitnes və sağlam həyat tətbiqidir. Məşq, su, yuxu, çəki və əlavələr bir yerdə.</p>
+        <span class="soon">Tezliklə Google Play-də</span>
+        <span class="note">Android üçün. İlk 7 gün pulsuz.</span>
+      </div>
+      <img class="shot" src="img/az-1-today.png" width="1080" height="1920" alt="Bu gün ekranı: seriya, kalori norması və su izləyicisi">
+    </div>
+
+    <section id="imkanlar">
+      <h2>Tətbiqdə nə var</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">🔥</div><h3>Gündəlik normaların</h3><p>Boyuna, çəkinə, yaşına və məqsədinə görə kalori, su və yuxu norman hesablanır.</p></div>
+        <div class="card"><div class="ico">🎬</div><h3>Məşq videoları</h3><p>Evdə, yoxsa zalda məşq edəcəyini seç. Yüngül, orta və ağır səviyyəli paketlər.</p></div>
+        <div class="card"><div class="ico">💧</div><h3>Su izləyicisi</h3><p>Stəkan həcmini və hədəfi özün ayarla. Xatırlatmalar yuxu saatlarında səni narahat etmir.</p></div>
+        <div class="card"><div class="ico">💊</div><h3>Protein və əlavələr</h3><p>Qəbul etdiklərini siyahıya əlavə et, xatırlatma qur və gündəlik qeyd et.</p></div>
+        <div class="card"><div class="ico">⚖️</div><h3>Proqress</h3><p>Çəki və bədən ölçülərini qrafikdə izlə, seriyanı davam etdir, həftəlik hesabatı gör.</p></div>
+        <div class="card"><div class="tag">Premium</div><h3>Daha çox</h3><p>Treyner profilləri, 30 günlük çağırışlar və yemək qeydi. Yeməyin şəklini çək, AI təxmini kalorini hesablasın.</p></div>
+      </div>
+    </section>
+
+    <section id="ekranlar">
+      <h2>Ekranlar</h2>
+      <div class="shots">
+        <figure><img class="shot" src="img/az-1-today.png" width="1080" height="1920" loading="lazy" alt="Bu gün ekranı"><figcaption>Bu gün</figcaption></figure>
+        <figure><img class="shot" src="img/az-2-workouts.png" width="1080" height="1920" loading="lazy" alt="Məşqlər ekranı"><figcaption>Məşqlər</figcaption></figure>
+        <figure><img class="shot" src="img/az-3-progress.png" width="1080" height="1920" loading="lazy" alt="Proqress ekranı"><figcaption>Proqress</figcaption></figure>
+        <figure><img class="shot" src="img/az-4-challenges.png" width="1080" height="1920" loading="lazy" alt="Çağırışlar ekranı"><figcaption>Çağırışlar</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="warn">⚠️ Movera tibbi məsləhət vermir. Sağlamlıq probleminiz varsa həkimə müraciət edin. Tətbiq 18 yaşdan yuxarılar üçündür.</div>
+    </section>
+  </main>
+
+  <footer id="elaqe">
+    <span>© 2026 Movera</span>
+    <span>Əlaqə: <a href="mailto:xedicequliyeva1399@gmail.com">xedicequliyeva1399@gmail.com</a></span>
+    <a href="https://xedicequliyeva1399-maker.github.io/movera-legal/privacy.html">Məxfilik siyasəti</a>
+    <a href="https://xedicequliyeva1399-maker.github.io/movera-legal/delete-account.html">Hesabı silmək</a>
+  </footer>
+</div>
+</body>
+</html>
